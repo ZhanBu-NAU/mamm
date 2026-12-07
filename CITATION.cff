@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: >-
+  If you use this software in your work, please cite it using the metadata
+  from this file.
+type: software
+title: "mamm: Minimum-Adjustment and Maximum-Modularity consensus reaching over sparse preferences"
+version: 1.0.0
+date-released: "2026-12-07"
+license: MIT
+repository-code: "https://github.com/ZhanBu-NAU/mamm"
+authors:
+  - name: "ZhanBu-NAU"
