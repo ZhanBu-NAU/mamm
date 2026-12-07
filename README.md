@@ -13,7 +13,8 @@ Consensus reaching in social network group decision making (SNGDM) presumes
 complete preferences, a social structure settled independently of the
 preferences, and decision makers (DMs) who revise on request. A rating platform
 offers none of the three: ratings are sparse, the trust network is
-self-organized, and users are autonomous. MAMM casts consensus reaching as one
+self-organized, and users do not cooperate in consensus reaching. MAMM casts
+consensus reaching as one
 optimization problem in which the soft community memberships are decision
 variables on an equal footing with the preferences:
 
