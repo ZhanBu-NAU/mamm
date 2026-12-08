@@ -21,7 +21,7 @@ def community_edge_influence(
     backend: NumpyBackend | None = None,
     observation_mask: np.ndarray | None = None,
 ) -> EdgeInfluence:
-    """Construct the SCMCF matrix W(S) without materializing a dense matrix."""
+    """Construct the co-membership-calibrated influence W(S) without a dense matrix."""
     backend = backend or NumpyBackend()
     adjacency = sparse.csr_matrix(adjacency, dtype=float)
     rows, cols = _edge_layout(adjacency)

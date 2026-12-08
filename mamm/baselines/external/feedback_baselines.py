@@ -1,6 +1,6 @@
 """CPU implementations of the ten canonical external comparison adapters.
 
-These classes deliberately do not implement the SCMCF membership game. They
+These classes deliberately do not implement the MAMM membership update. They
 keep the intervention object of the selected external mechanism: dynamic trust
 and recommendation feedback for Guo, dynamic trust and limited compromise for
 Zou, overlapping-community recommendation feedback for Ding, and
@@ -606,7 +606,7 @@ class _FeedbackAdapter(InfluenceMechanism):
 
     @property
     def memberships(self) -> None:
-        """External adapters do not expose SCMCF membership adjustments."""
+        """External adapters do not expose membership adjustments."""
         return None
 
     @property

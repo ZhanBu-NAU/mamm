@@ -1,4 +1,4 @@
-"""Validated input model shared by SCMCF and external baselines."""
+"""Validated input model shared by the mechanisms of the library."""
 
 from __future__ import annotations
 
